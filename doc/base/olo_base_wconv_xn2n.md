@@ -25,7 +25,7 @@ The entity does little-endian data alignment as shown in the figure below.
 
 ![Data alignment](./wconv/olo_base_wconv_xn2n_align.png)
 
-The with conversion does also handle the last-flag according to AXI specification and it can do alignment. To do so, an
+The width conversion does also handle the last-flag according to AXI specification and it can do alignment. To do so, an
 input word-enable signal _In_WordEna_ exists (one bit per _OutWidth_g_ bits). Words that are not enabled are not sent to
 the output. If the input is marked with the _In_Last_ flag, the last enabled word is marked with _Out_Last_ at the
 output.
